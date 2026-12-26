@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="JS/main.js"></script>
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <header class="header">
+            <div>
+                <p class="subtitle">YOUR PERSONAL WORKSPACE</p>
+                <h1>Task Manager<span>.</span></h1>
+                <p class="description">Organize your day, achieve your goals.</p>
+            </div>
+            <div class="header-icon">✓</div>
+        </header>
+
+        <main>
+            <section class="task-section">
+                <div class="section-heading">
+                    <div>
+                        <p class="subtitle">STAY PRODUCTIVE</p>
+                        <h2>My Tasks</h2>
+                    </div>
+                </div>
+                <div class="stats-container">
+
+                    <div class="stat-card total">
+                        <span class="stat-icon">📋</span>
+                        <h3 id="totalCount">0</h3>
+                        <p>Total Tasks</p>
+                    </div>
+
+                    <div class="stat-card completed-stat">
+                        <span class="stat-icon">✅</span>
+                        <h3 id="completedCount">0</h3>
+                        <p>Completed</p>
+                    </div>
+
+                    <div class="stat-card pending-stat">
+                        <span class="stat-icon">⏳</span>
+                        <h3 id="pendingCount">0</h3>
+                        <p>Pending</p>
+                    </div>
+
+                </div>
+                <div class="add-task">
+                    <input type="text" id="taskInput" placeholder="What do you need to do?">
+                    <button id="addBtn">+ Add Task</button>
+                </div>
+
+                <div class="task-controls">
+                    <input type="text" id="searchInput" placeholder="Search tasks...">
+
+                    <select id="filterSelect">
+                        <option value="all">All Tasks</option>
+                        <option value="completed">Completed</option>
+                        <option value="pending">Pending</option>
+                    </select>
+                </div>
+
+                <ul id="taskList"></ul>
+            </section>
+
+            <section class="api-section">
+                <div class="section-heading">
+                    <div>
+                        <p class="subtitle">EXTERNAL DATA</p>
+                        <h2>Tasks From API</h2>
+                    </div>
+                    <div class="api-actions">
+                        <span class="api-badge">LIVE DATA</span>
+                        <button id="refreshApiBtn">↻ Refresh</button>
+                    </div>
+                </div>
+
+                <p id="apiMessage"></p>
+                <ul id="apiTaskList"></ul>
+            </section>
+        </main>
+
+        <footer>
+            Made with <span>♥</span>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
